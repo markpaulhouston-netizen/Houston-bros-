@@ -14,7 +14,7 @@ _Last updated: Jun 12, 2026._
 
 ## ⏳ Blockers (what's stopping content from going out)
 1. **Real venue photos** — hard blocker for all video. Upload via Higgsfield widget.
-2. **Connect Andys (`@andys_weho`)** in Blotato (only account left; Madame Siam on hold).
+2. **Connect Andys (`@andys_weho`) and Madame Siam (`@madamesiamla`)** in Blotato (both need connecting; Madame Siam hold lifted Dec 27).
 3. **n8n recurring workflow** — not built yet (spec only).
 
 ## 🎯 Functional readiness: ~55%
